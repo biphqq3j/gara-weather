@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- %1$s は文字列、%1$d は整数です。番号・型を残して編集してください。 -->
+
+    <!-- アプリ・共通のボタン -->
+    <string name="app_name">志゛ょいねる</string>
+    <string name="app_version">%1$s　%2$s</string>
+    <string name="menu_title">メニュー</string>
+    <string name="update_key">決定　更新</string>
+    <string name="locations">地点</string>
+    <string name="today">今日</string>
+    <string name="tomorrow">明日</string>
+    <string name="not_fetched">未取得</string>
+    <string name="from_cache">%1$s 保存分</string>
+    <string name="downloaded">%1$s 取得</string>
+    <string name="help_shortcut">8 で使い方</string>
+    <string name="short_places">0 地点</string>
+    <string name="cancel_update">更新中止</string>
+    <string name="back">戻る</string>
+    <string name="close">閉じる</string>
+    <string name="cancel">キャンセル</string>
+    <string name="select_key">決定　選択</string>
+    <string name="help_key">8 使い方</string>
+    <string name="change_key">左右　切替</string>
+    <string name="next_key">決定　次へ</string>
+    <string name="save_key">決定　保存</string>
+    <string name="back_cancel">戻る　取消</string>
+
+    <!-- 天気・予報の日時 -->
+    <string name="refresh_prompt">決定で更新</string>
+    <string name="gps_refresh">GPSで現在地を取得</string>
+    <string name="weather_source">気象庁の天気予報</string>
+    <string name="degrees">%1$s℃</string>
+    <string name="station">気温　%1$s</string>
+    <string name="forecast_missing">明日の予報はまだありません</string>
+    <string name="forecast_start">まずは決定キーを押してください</string>
+    <string name="network_hint">更新したときだけ通信します</string>
+    <string name="shortcuts">0 で地点の登録　9 で表示モード</string>
+    <string name="day_hint">上下で今日と明日を切り替え</string>
+    <string name="slot_title">＊　3時間ごとの天気　＃</string>
+    <string name="rain_interval">降水確率は6時間ごと</string>
+    <string name="date_switch">上下で日付切替</string>
+    <string name="temp_range">予想気温　%1$s</string>
+    <string name="timeline_title">時間別の予報</string>
+    <string name="timeline_name">時間別予報</string>
+    <string name="area_station">%1$s　気温 %2$s</string>
+    <string name="datetime">日時</string>
+    <string name="sky">天気</string>
+    <string name="temperature">気温</string>
+    <string name="precipitation">降水</string>
+    <string name="wind">風向</string>
+    <string name="report_at">発表 %1$s　降水確率は6時間ごと</string>
+    <string name="scroll">上下でスクロール</string>
+
+    <!-- 未取得画面・警報 -->
+    <string name="empty_action">決定で%1$sを取得</string>
+    <string name="empty_gps">現在地は更新時のみGPSで測位</string>
+    <string name="empty_network">更新時だけ気象庁に接続します</string>
+    <string name="alert_heading">警報・注意報</string>
+    <string name="alert_unknown">警報・注意報　未取得</string>
+    <string name="alert_none">気象警報・注意報なし</string>
+    <string name="alert_incomplete">%1$sの情報を未確認</string>
+    <string name="alert_partial">（一部未確認）</string>
+    <string name="alert_as_of">警報・注意報　%1$s 取得時点</string>
+    <string name="alert_saved">保存分　%1$s</string>
+    <string name="alert_check">未確認の警報・注意報あり</string>
+    <string name="alert_count">発表中　%1$d件</string>
+    <string name="alert_stale">保存情報です。決定で更新してください。</string>
+    <string name="alert_missing">未確認　%1$s</string>
+    <string name="alert_retry">決定キーで再取得できます。</string>
+    <string name="warning_at">%1$s　%2$s 取得時点</string>
+    <string name="alert_limit">気象庁発表分・指定河川の氾濫情報を除く</string>
+    <string name="alert_manual">自動通知なし　決定で最新情報を確認</string>
+
+    <!-- 地震・雷・雨雲 -->
+    <string name="quake_title">地震情報</string>
+    <string name="quake_scope">全国　震源・最大震度</string>
+    <string name="quake_empty">表示できる情報がありません</string>
+    <string name="intensity">最大震度</string>
+    <string name="quake_scroll">上下で移動・左右で5件ずつ移動</string>
+    <string name="quake_limit">緊急地震速報・津波情報は対象外</string>
+    <string name="lightning_title">雷活動度・落雷</string>
+    <string name="radar_title">雨雲レーダー</string>
+    <string name="analysis_time">%1$s 解析</string>
+    <string name="layer_unknown">活動度 未取得</string>
+    <string name="lightning">雷情報</string>
+    <string name="rain">雨雲</string>
+    <string name="radar_scale">幅 約%1$dkm　上下で%2$s</string>
+    <string name="zoom_out">縮小</string>
+    <string name="zoom_in">拡大</string>
+    <string name="activity_level">活動度</string>
+    <string name="strikes">全図　■ 落雷 %1$d 件　× 雲放電 %2$d 件</string>
+    <string name="strikes_missing">雷の観測データは未取得</string>
+    <string name="strike_window">%1$s までの5分間</string>
+    <string name="rain_units">降水強度（mm/h）</string>
+    <string name="map_credit">気象庁データを加工　欠測域の表示なし</string>
+
+    <!-- 地点・メニュー・表示モード -->
+    <string name="place_title">地点の登録・選択</string>
+    <string name="area_title">地域を選択</string>
+    <string name="delete_title">地点を削除しますか？</string>
+    <string name="current">現在地</string>
+    <string name="current_city">現在地・%1$s</string>
+    <string name="tokyo_chiyoda">東京・千代田区</string>
+    <string name="gps_option">現在地　（更新時のみ測位）</string>
+    <string name="place_add">＋　地点を登録</string>
+    <string name="place_full">登録は5地点まで</string>
+    <string name="registered">%1$s　登録済</string>
+    <string name="delete_city">%1$s を削除</string>
+    <string name="delete_hint">削除する地点を選び ＃ を押します</string>
+    <string name="place_hint">現在地＋5地点まで　＃ で登録解除</string>
+    <string name="confirm_hint">決定すると反映します</string>
+    <string name="menu_hint">上下で選択　電話帳キーで閉じる</string>
+    <string name="move_hint">上下で選択　左右で8件移動</string>
+    <string name="styles_title">表示モード</string>
+    <string name="example_number">見本　%1$d / %2$d</string>
+    <string name="sample_night">夜の%1$s</string>
+    <string name="in_use">使用中</string>
+    <string name="sample_keys">上下で選択　左右で天気の見本</string>
+    <string name="sample_notice">見本は予報ではありません</string>
+
+    <!-- 手動更新とエラー -->
+    <string name="update_failed">更新失敗・取得時刻を確認　%1$s</string>
+    <string name="progress">%1$sを取得中　%2$d / 3</string>
+    <string name="downloading">気象庁から取得中…</string>
+    <string name="stopped">更新を中止しました</string>
+    <string name="refresh_first">先に決定で予報を更新してください</string>
+    <string name="gps_timeout">測位できません。屋外で再度お試しください</string>
+    <string name="cache_error">保存データを読めません。更新してください</string>
+    <string name="gps_permission">現在地には位置情報の許可が必要です</string>
+    <string name="gps_enable">端末のGPSを有効にしてください</string>
+    <string name="gps_busy">GPSで測位中　戻るで中止</string>
+    <string name="gps_error">GPSを利用できません</string>
+    <string name="gps_area">国内の区域を特定できません。地点を選択</string>
+    <string name="gps_disabled">GPSが無効です</string>
+    <string name="network_error">通信できません。接続を確認</string>
+    <string name="https_error">HTTPS接続エラー</string>
+    <string name="parse_error">配信データを読めません</string>
+    <string name="fetch_error">取得に失敗しました</string>
+    <string name="remaining_skipped">以降未更新</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 志゛ょいねるのために描いた、雨粒の中の晴れ間。外部の図案やフォントは使用していません。 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="56dp" android:height="56dp"
+    android:viewportWidth="100" android:viewportHeight="100">
+    <path android:name="sky" android:fillColor="#192B54"
+        android:pathData="M24,2 H76 Q98,2 98,24 V76 Q98,98 76,98 H24 Q2,98 2,76 V24 Q2,2 24,2 Z" />
+    <path android:name="raindrop" android:fillColor="#44D8D2"
+        android:pathData="M43.5,10 Q46,7 48.5,10 C57,21 77,42 77,59 C77,76 63,90 46,90 C29,90 15,76 15,59 C15,42 35,21 43.5,10 Z" />
+    <path android:name="water" android:fillColor="#1489CB"
+        android:pathData="M15,60 C33,65 52,67 77,53 Q77,56 77,59 C77,76 63,90 46,90 C29,90 15,76 15,60 Z" />
+    <path android:name="rays" android:fillColor="#FFCE59"
+        android:pathData="M66,14 A2.5,2.5 0,0 1,71,14 V18 A2.5,2.5 0,0 1,66,18 Z
+            M82,20 A2.5,2.5 0,0 1,86,23 L83,27 A2.5,2.5 0,0 1,79,24 Z
+            M86,35 H90 A2.5,2.5 0,0 1,90,40 H86 A2.5,2.5 0,0 1,86,35 Z" />
+    <path android:name="sun" android:fillColor="#FFCB46"
+        android:pathData="M81,38 A14,14 0,1 1,53,38 A14,14 0,1 1,81,38 Z" />
+    <path android:name="sunset" android:fillColor="#FF8D3B"
+        android:pathData="M53,38 Q65,46 81,35.5 C83,45 75,53 67,53 C59,53 53,47 53,38 Z" />
+    <path android:name="cloud" android:fillColor="#FFF9E8"
+        android:pathData="M15,60 A5.5,5.5 0,1 1,15,49 H21 C22,43 27,39 33,40 C39,25 59,27 63,42 C69,39 76,43 77,49 H83 A5.5,5.5 0,0 1,83,60 Z" />
+    <path android:name="shower" android:fillColor="#FFF9E8"
+        android:pathData="M39,67 A3,3 0,0 1,44,70 L41,75 A3,3 0,0 1,36,72 Z
+            M54,67 A3,3 0,0 1,59,70 L53,80 A3,3 0,0 1,48,77 Z" />
+    <path android:name="glint" android:fillColor="#9FF5E4"
+        android:pathData="M22,69 Q21,66 24,66 Q26,66 27,69 Q29,74 34,78 Q37,80 35,82 Q33,84 31,82 Q25,78 22,69 Z" />
+</vector>

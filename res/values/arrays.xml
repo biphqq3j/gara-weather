@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 番号はキーの割り当てと対応します。項目の順番は維持してください。 -->
+    <string-array name="pages">
+        <item>天気</item>
+        <item>時間別</item>
+        <item>警報</item>
+        <item>雨雲</item>
+        <item>雷</item>
+        <item>地震</item>
+    </string-array>
+
+    <string-array name="menu">
+        <item>1　天気</item>
+        <item>2　時間別の予報</item>
+        <item>3　警報・注意報</item>
+        <item>4　雨雲レーダー</item>
+        <item>5　雷活動度・落雷</item>
+        <item>6　地震情報</item>
+        <item>0　地点の登録・削除</item>
+        <item>8　使い方・出典</item>
+        <item>9　表示モード</item>
+    </string-array>
+
+    <string-array name="download_steps">
+        <item>警報</item>
+        <item>時間別</item>
+        <item>日別</item>
+    </string-array>
+
+    <string-array name="theme_names">
+        <item>猫UI</item>
+        <item>観光UI</item>
+        <item>美少年UI</item>
+    </string-array>
+
+    <string-array name="theme_notes">
+        <item>黒猫と子猫ののんびり暮らし</item>
+        <item>全国の名所と季節の風景</item>
+        <item>なぎ　18歳・長野県松本市生まれ</item>
+    </string-array>
+
+    <string-array name="sample_weather">
+        <item>晴れ</item>
+        <item>晴れ</item>
+        <item>雨</item>
+        <item>雪</item>
+        <item>晴れ</item>
+        <item>くもり</item>
+    </string-array>
+
+    <!-- pages と同じ順序です。 -->
+    <string-array name="empty_hints">
+        <item>予報を更新してください</item>
+        <item>3時間ごとの天気・気温・風向</item>
+        <item>警報がないという意味ではありません</item>
+        <item>雨雲の位置と降水の強さを表示</item>
+        <item>雷の活動度と直近5分の放電を表示</item>
+        <item>全国の震源と最大震度を表示</item>
+    </string-array>
+</resources>

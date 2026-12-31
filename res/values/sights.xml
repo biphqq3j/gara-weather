@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 0 は現在地を特定する前の表示、1〜47 は都道府県コード順。絵は Travel.java と対応。 -->
+    <string-array name="sights">
+        <item>日本の風景</item>
+        <item>札幌市時計台</item>
+        <item>弘前城</item>
+        <item>岩手山</item>
+        <item>松島</item>
+        <item>田沢湖</item>
+        <item>銀山温泉</item>
+        <item>鶴ヶ城</item>
+        <item>筑波山</item>
+        <item>華厳の滝</item>
+        <item>草津の湯畑</item>
+        <item>川越の時の鐘</item>
+        <item>犬吠埼灯台</item>
+        <item>東京タワー</item>
+        <item>横浜みなとみらい</item>
+        <item>佐渡のたらい舟</item>
+        <item>立山連峰</item>
+        <item>兼六園</item>
+        <item>東尋坊</item>
+        <item>河口湖と富士山</item>
+        <item>松本城</item>
+        <item>白川郷</item>
+        <item>富士山と茶畑</item>
+        <item>名古屋城</item>
+        <item>二見の夫婦岩</item>
+        <item>琵琶湖の鳥居</item>
+        <item>八坂の塔</item>
+        <item>大阪城</item>
+        <item>姫路城</item>
+        <item>奈良公園</item>
+        <item>那智の滝</item>
+        <item>鳥取砂丘</item>
+        <item>出雲大社</item>
+        <item>倉敷美観地区</item>
+        <item>宮島の大鳥居</item>
+        <item>錦帯橋</item>
+        <item>鳴門の渦潮</item>
+        <item>瀬戸大橋</item>
+        <item>道後温泉</item>
+        <item>桂浜</item>
+        <item>福岡タワー</item>
+        <item>唐津城</item>
+        <item>眼鏡橋</item>
+        <item>熊本城</item>
+        <item>別府の湯けむり</item>
+        <item>青島</item>
+        <item>桜島</item>
+        <item>首里城</item>
+    </string-array>
+
+</resources>

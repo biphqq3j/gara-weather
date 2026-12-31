@@ -1,0 +1,16 @@
+/build/
+/signing/
+*.jks
+*.p12
+*.idsig
+.DS_Store
+/dist/
+*.keystore
+*.pem
+*.key
+.env
+.env.*
+local.properties
+__pycache__/
+*.pyc
+.idea/

@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 先頭は見出し、続く最大10行が本文です。1行は全角18文字程度が目安です。 -->
+    <string-array name="help_keys">
+        <item>キーの使い方</item>
+        <item>決定　表示中の情報を更新</item>
+        <item>左右　地点の切り替え</item>
+        <item>上下　今日と明日／スクロール</item>
+        <item>＊／＃　天気画面を3時間ずつ移動</item>
+        <item>1　天気　　　2　時間別</item>
+        <item>3　警報　　　4　雨雲</item>
+        <item>5　雷　　　　6　地震</item>
+        <item>0　地点の登録・削除</item>
+        <item>電話帳／7　メニュー　8　使い方</item>
+        <item>9　表示モード　戻る　取消</item>
+    </string-array>
+
+    <string-array name="help_corners">
+        <item>十字キーの四隅</item>
+        <item>左上　電話帳　メニューを開閉</item>
+        <item>右上　カメラ　地点の登録・選択</item>
+        <item>左下　メール　今日の天気</item>
+        <item>右下　ブラウザ　明日の天気</item>
+        <item>各キーは短く押します。</item>
+        <item>日付を変えても通信しません。</item>
+        <item>天気画面の左上にある日付と</item>
+        <item>時刻を確認してください。</item>
+    </string-array>
+
+    <string-array name="help_themes">
+        <item>表示モードと人物紹介</item>
+        <item>9 で表示モードを開きます。</item>
+        <item>上下で選択、左右で見本を切替。</item>
+        <item>決定で保存、戻るで取り消します。</item>
+        <item>観光の絵は都道府県ごとの名所です。</item>
+        <item>美少年UIの「なぎ」は18歳。</item>
+        <item>長野県松本市で生まれ育ちました。</item>
+        <item>趣味は山歩きと星空観察。</item>
+        <item>晴れた朝は常念岳の雲を見てから</item>
+        <item>自転車で出かけます。</item>
+    </string-array>
+
+    <string-array name="help_places">
+        <item>現在地と登録地点</item>
+        <item>0 → 地点を登録 → 地域 → 市区町村</item>
+        <item>現在地のほかに5地点まで。</item>
+        <item>地点一覧で ＃ を押すと削除。</item>
+        <item>現在地で決定を押したときだけ</item>
+        <item>GPSで測位します。最大45秒。</item>
+        <item>座標から端末内で地域を判定し、</item>
+        <item>区域番号や地図番号で通信します。</item>
+        <item>境界付近では地点名を確認し、</item>
+        <item>必要に応じて地点を登録してください。</item>
+    </string-array>
+
+    <string-array name="help_forecast">
+        <item>予報の見方</item>
+        <item>天気は予報区域、気温は代表地点の</item>
+        <item>3時間ごとの予報値です。</item>
+        <item>降水確率は6時間枠の値です。</item>
+        <item>発表前の時間帯は表示されません。</item>
+        <item>雨雲・雷は上下で拡大と縮小。</item>
+        <item>地図中央の赤い点は選択地点です。</item>
+        <item>地図は概略で欠測域の表示は省略。</item>
+        <item>雷の観測には誤差や見逃しがあります。</item>
+        <item>空白でも安全とは限りません。</item>
+    </string-array>
+
+    <string-array name="help_safety">
+        <item>防災情報について</item>
+        <item>手動更新のみ。自動通知はありません。</item>
+        <item>気象警報等を市町村等の単位で表示。</item>
+        <item>指定河川の氾濫情報は対象外です。</item>
+        <item>地震は全国の直近の発表から抜粋。</item>
+        <item>緊急地震速報・津波情報は対象外です。</item>
+        <item>発表・取得時刻はすべて日本時間。</item>
+        <item>保存情報は古くなることがあります。</item>
+        <item>防災には気象庁・自治体などの</item>
+        <item>最新の公式情報も確認してください。</item>
+    </string-array>
+
+    <string-array name="help_sources">
+        <item>アプリと出典</item>
+        <item>@string/app_name</item>
+        <item>出典　気象庁ホームページ</item>
+        <item>https://www.jma.go.jp/bosai/</item>
+        <item>wdist/　地域時系列予報</item>
+        <item>forecast/　天気予報</item>
+        <item>warning/　警報・注意報</item>
+        <item>nowc/　雨雲の動き・雷</item>
+        <item>quake/　地震情報</item>
+        <item>気象庁のデータ・予報区等GISを</item>
+        <item>加工した非公式のアプリです。</item>
+    </string-array>
+
+    <string-array name="help_map">
+        <item>地図の出典</item>
+        <item>気象庁「予報区等GISデータ」</item>
+        <item>市町村等（気象警報等）</item>
+        <item>2026年12月2日版</item>
+        <item>https://www.data.jma.go.jp/</item>
+        <item>developer/gis.html</item>
+        <item>「志゛ょいねる」の開発者が</item>
+        <item>境界を簡略化し、気象庁の区域名と</item>
+        <item>代表座標を組み合わせました。</item>
+        <item>雨雲や雷の情報は更新時に重ねます。</item>
+    </string-array>
+
+    <string-array name="help_license">
+        <item>ライセンスと素材</item>
+        <item>独自プログラム　MIT License</item>
+        <item>© 2026 Joyner contributors</item>
+        <item>全文はAPK内 assets/LICENSE</item>
+        <item>気象庁の情報は別の利用条件です。</item>
+        <item>加工内容・素材の出典はAPK内の</item>
+        <item>assets/NOTICE.md に記載。</item>
+        <item>人物画はAI生成の架空の人物です。</item>
+    </string-array>
+
+</resources>
